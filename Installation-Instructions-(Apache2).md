@@ -19,7 +19,10 @@ Create a database for the software to use.
 Give the user all permissions within the AtomicBlog database only.
 > GRANT ALL PRIVILEGES ON AtomicBlog.* TO 'username'@'localhost';
 
-Finally, run the following command and enter "y" to everything unless it tells you that you can safely enter "n".
+Exit the MySQL shell.
+> exit;
+
+Finally, run the following terminal command and enter "y" to everything unless it tells you that you can safely enter "n".
 > sudo mysql_secure_installation
 
 # Setting Up Apache2
