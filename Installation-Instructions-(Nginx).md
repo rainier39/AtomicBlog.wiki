@@ -1,5 +1,5 @@
 # Introduction
-AtomicBlog can be installed and run in a variety of environments. These instructions assume a Debian or Ubuntu based Linux distribution. I've used Debian 13 to test and devise the following instructions.
+AtomicBlog can be installed and run in a variety of environments. These instructions assume a Debian or Ubuntu based Linux distribution. I've used Debian 13 to test and devise the following instructions. Note that AtomicBlog is currently broken on Nginx and will not work due to pretty urls not working properly. You can install the forum and see the home page, but that is all. I will probably get around to fixing this issue sometime in the future. Until then, use Apache2.
 
 # Installing Dependencies
 The necessary dependencies can be installed with the following shell command.
@@ -26,7 +26,7 @@ Finally, run the following terminal command and enter "y" to everything unless i
 > sudo mysql_secure_installation
 
 # Setting Up Nginx
-These instructions are for the most basic possible Apache2 setup. That is, no domain name, no SSL certificates, no HTTPS. Just a basic HTTP server that serves the AtomicBlog application.
+These instructions are for the most basic possible Nginx setup. That is, no domain name, no SSL certificates, no HTTPS. Just a basic HTTP server that serves the AtomicBlog application.
 
 Navigate to the WWW (world wide web) directory.
 > cd /var/www
@@ -43,13 +43,14 @@ Create a copy of the default configuration, naming it atomic.
 Edit the configuration file.
 > sudo nano atomic
 
-Replace `root /var/www/html;` with `root /var/www/atomic;`. Add `index.php` to the `index` list. If you have a domain you will want to edit `server_name`'s value, that is beyond the scope of these instructions though. Uncomment the lines beneath the `pass PHP scripts to FastCGI server` line. Leave the `fastcgi_pass 127.0.0.1:9000;` line commented out. Replace the `fast_cgi_pass unix:/run/php/php7.4-fpm.sock;` line with `fastcgi_pass unix:/run/php/php-fpm.sock;`. If you want to specify your exact php version, you can run `sudo cat /run/php` to see what it's named and then do that. If you only plan on having one version of PHP installed, then using `php-fpm.sock` is recommended.
+Replace `root /var/www/html;` with `root /var/www/atomic;`. Add `index.php` to the `index` list. Change `server_name _` to `server_name localhost` or whatever your domain is if you have one. Uncomment the lines beneath the `pass PHP scripts to FastCGI server` line. Leave the `fastcgi_pass 127.0.0.1:9000;` line commented out. Replace the `fast_cgi_pass unix:/run/php/php7.4-fpm.sock;` line with `fastcgi_pass unix:/run/php/php-fpm.sock;`. If you want to specify your exact php version, you can run `sudo cat /run/php` to see what it's named and then do that. If you only plan on having one version of PHP installed, then using `php-fpm.sock` is recommended.
 
-Also, inside of the `location / {}` block, comment out the existing content and add this: (BROKEN, TO FIX LATER)
+Also, inside of the `location / {}` block, comment out the existing content and add this:
 ```
-    index index.php;
     try_files $uri $uri/ /index.php?$args;
 ```
+
+Note that this mod rewrite rule is broken on local installs of the software. Allegedly this works on more standard public webservers so I'm leaving it here until a later date.
 
 Enable the site.
 > sudo ln -s /etc/nginx/sites-available/atomic /etc/nginx/sites-enabled/
