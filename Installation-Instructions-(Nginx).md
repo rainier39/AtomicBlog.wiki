@@ -1,5 +1,5 @@
 # Introduction
-AtomicBlog can be installed and run in a variety of environments. These instructions assume a Debian or Ubuntu based Linux distribution. I've used Debian 13 to test and devise the following instructions. Note that AtomicBlog is currently broken on Nginx and will not work due to pretty urls not working properly. You can install the forum and see the home page, but that is all. I will probably get around to fixing this issue sometime in the future. Until then, use Apache2.
+AtomicBlog can be installed and run in a variety of environments. These instructions assume a Debian or Ubuntu based Linux distribution. I've used Debian 13 to test and devise the following instructions.
 
 # Installing Dependencies
 The necessary dependencies can be installed with the following shell command.
@@ -50,7 +50,7 @@ Also, inside of the `location / {}` block, comment out the existing content and 
     try_files $uri $uri/ /index.php?$args;
 ```
 
-Note that this mod rewrite rule is broken on local installs of the software. Allegedly this works on more standard public webservers so I'm leaving it here until a later date.
+Note that this mod rewrite rule is broken on local installs of the software. Allegedly this works on more standard public webservers so I'm leaving it here until a later date. For now, I can't test it so prettyURLs may just not work on Nginx.
 
 Enable the site.
 > sudo ln -s /etc/nginx/sites-available/atomic /etc/nginx/sites-enabled/
@@ -87,3 +87,6 @@ With this setup, root will own every file, and only the config file and images d
 
 # Installing AtomicBlog
 Assuming you're on the same machine as AtomicBlog has been set up on, open your browser and navigate to `localhost`. You should see the AtomicBlog installer. Fill out the install form as desired, ensuring to use the MySQL user and database you created earlier in this guide. The SQL server will be `localhost`. After this, your blog should be installed and everything should be working smoothly.
+
+# Enabling prettyURLs
+If you want your URLs to look like `http://localhost/posts` instead of `http://localhost/index.php?url=posts` you will have to manually edit the config file. Simply change `prettyURLs` from `false` to `true`. This doesn't work in localhost test environments but may work on traditional public environments. I haven't tested it so it's quite possible prettyURLs don't work on Nginx for now and will only be available on Apache2.
