@@ -77,13 +77,10 @@ Move all of the files up into the current directory.
 Remove the AtomicBlog folder, it just contains some github related files that aren't needed for a production server.
 > sudo rm -rf AtomicBlog
 
-Make the config file readable and writable for all users.
-> sudo chmod 666 core/config.php
+Make the core and images directories readable and writable for all users.
+> sudo chmod 777 core images
 
-Make the images folder readable and writable for all users.
-> sudo chmod 777 images
-
-With this setup, root will own every file, and only the config file and images directory will be writable to other users so that AtomicBlog can install and upload images.
+With this setup, root will own every file, and only the core and images directories will be writable to other users so that AtomicBlog can install and upload images, and manage the config.
 
 # Installing AtomicBlog
 Assuming you're on the same machine as AtomicBlog has been set up on, open your browser and navigate to `localhost`. You should see the AtomicBlog installer. Fill out the install form as desired, ensuring to use the MySQL user and database you created earlier in this guide. The SQL server will be `localhost`. After this, your blog should be installed and everything should be working smoothly.
