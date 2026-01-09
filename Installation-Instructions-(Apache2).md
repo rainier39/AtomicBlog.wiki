@@ -87,11 +87,8 @@ If you need the .htaccess file for some reason, run the following command. (you 
 Remove the AtomicBlog folder, it just contains some github related files that aren't needed for a production server.
 > sudo rm -rf AtomicBlog
 
-Make the config file readable and writable for all users.
-> sudo chmod 666 core/config.php
-
-Make the images folder readable and writable for all users.
-> sudo chmod 777 images
+Make the core and images directories readable and writable for all users.
+> sudo chmod 777 core images
 
 With this setup, root will own every file, and only the config file and images directory will be writable to other users so that AtomicBlog can install and upload images.
 
