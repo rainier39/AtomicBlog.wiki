@@ -17,16 +17,14 @@ Using a number followed by a dot or a closing parenthesis. Like so:
 2) Item
 ```
 ## Bold
-Using two asterisks or underscores on each side. Like so:
+Using two asterisks on each side. Like so:
 ```
 **Bold**
-__Bold__
 ```
 ## Italic
-Using one asterisk or underscore on each side. Like so:
+Using one asterisk on each side. Like so:
 ```
 *Italic*
-_Italic_
 ```
 ## Code block
 Using 3 backticks (`) on each side.
@@ -56,7 +54,7 @@ A greater than symbol followed by a space. Like so:
 > Blockquote
 ```
 ## Image
-Exclamation mark, alt text in square brackets, image link in parentheses. Like so:
+Exclamation mark, alt text (optional) in square brackets, image link in parentheses. Like so:
 ```
 ![alt text](https://example.com/image.png)
 ```
