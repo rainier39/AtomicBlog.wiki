@@ -45,7 +45,7 @@ Copy the default site configuration, naming the copy atomic.
 Edit the configuration file. (you may also use vim or another editor if you are so inclined)
 > sudo nano atomic.conf
 
-Change `DocumentRoot` from `/var/www/html` to `/var/www/atomic`. Uncomment the `ServerName` line and change its value to `localhost`. Add the following just before the `</VirtualHost>` tag near the end of the file:
+Change `DocumentRoot` from `/var/www/html` to `/var/www/atomic`. Add the following just before the `</VirtualHost>` tag near the end of the file:
 
 ```
     <Directory /var/www/atomic>
