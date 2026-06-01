@@ -57,11 +57,11 @@ Change `DocumentRoot` from `/var/www/html` to `/var/www/atomic`. Uncomment the `
 
 There is an .htaccess file which contains the same rewrite code, however Apache2 should ignore .htaccess files by default. We could enable them but for security reasons it's best not to. That file exists in AtomicBlog because many online PHP hosts don't allow one to configure Apache2 but do allow .htaccess files for that purpose.
 
+Make sure your config is valid, if not, go back and make sure everything was typed in correctly.
+> sudo apachectl configtest
+
 We will need to enable the rewrite module with the following command.
 > sudo a2enmod rewrite
-
-Apply the change by restarting Apache2.
-> sudo systemctl restart apache2
 
 Disable the default Apache2 webpage.
 > sudo a2dissite 000-default
@@ -70,7 +70,7 @@ Enable our new AtomicBlog webpage.
 > sudo a2ensite atomic
 
 Reload Apache2 to apply the changes.
-> sudo systemctl reload apache2
+> sudo systemctl restart apache2
 
 Go into the AtomicBlog directory.
 > cd /var/www/atomic
