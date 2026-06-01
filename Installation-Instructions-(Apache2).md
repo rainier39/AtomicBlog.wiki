@@ -4,7 +4,7 @@ AtomicBlog can be installed and run in a variety of environments. These instruct
 # Installing Dependencies
 The necessary dependencies can be installed with the following shell command.
 
-> sudo apt-get install apache2 php php-mysql mariadb-server git
+> sudo apt install apache2 php php-mysql mariadb-server git
 
 # Setting Up MySQL
 Firstly, enter the MySQL shell with the following command. If you happen to be logged in as root, you may omit the `sudo` in this and all commands in this tutorial.
@@ -22,7 +22,7 @@ Give the user all permissions within the AtomicBlog database only.
 Exit the MySQL shell.
 > exit;
 
-Finally, run the following terminal command and enter "y" to everything unless it tells you that you can safely enter "n".
+Finally, run the following terminal command and enter "y" to everything unless it tells you that you can safely enter "n". If the command isn't found, ignore this step.
 > sudo mysql_secure_installation
 
 # Setting Up Apache2
@@ -76,16 +76,13 @@ Go into the AtomicBlog directory.
 > cd /var/www/atomic
 
 Download AtomicBlog using git.
-> sudo git clone https://github.com/rainier39/AtomicBlog
+> sudo git clone https://github.com/rainier39/AtomicBlog .
 
-Move all of the files up into the current directory.
-> sudo mv AtomicBlog/* ./
+If you need the .htaccess file for some reason, skip this step.
+> sudo rm .htaccess
 
-If you need the .htaccess file for some reason, run the following command. (you shouldn't need this)
-> sudo mv AtomicBlog/.htaccess ./
-
-Remove the AtomicBlog folder, it just contains some github related files that aren't needed for a production server.
-> sudo rm -rf AtomicBlog
+You may also remove the .git* files, and the README.md file if you wish.
+> sudo rm -rf .git* README.md
 
 Make the core and images directories readable and writable for all users.
 > sudo chmod 777 core images
