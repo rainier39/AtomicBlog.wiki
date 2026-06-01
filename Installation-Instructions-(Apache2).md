@@ -1,6 +1,8 @@
 # Introduction
 AtomicBlog can be installed and run in a variety of environments. These instructions assume a Debian or Ubuntu based Linux distribution. I've used Debian 12 to test and devise the following instructions.
 
+**Note that this is assuming you are installing to a local virtual machine or server. Additional changes and steps are required for Internet-facing servers.**
+
 # Installing Dependencies
 The necessary dependencies can be installed with the following shell command.
 
