@@ -87,7 +87,13 @@ You may also remove the .git* files, and the README.md file if you wish.
 > sudo rm -rf .git* README.md
 
 Make the core and images directories readable and writable for all users.
-> sudo chmod 777 core images
+> sudo chmod 777 config images
+
+OR, for a hardened production setup:
+> sudo chown www-data config images config/permissions.php
+> sudo chgrp www-data config images config/permissions.php
+> sudo chmod 755 config images
+> sudo chmod 644 config/permissions.php
 
 With this setup, root will own every file, and only the core and images directories will be writable to other users so that AtomicBlog can install and upload images, and manage the config.
 
