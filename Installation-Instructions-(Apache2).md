@@ -95,7 +95,7 @@ OR, for a hardened production setup:
 > sudo chmod 755 config images
 > sudo chmod 644 config/permissions.php
 
-With this setup, root will own every file, and only the core and images directories will be writable to other users so that AtomicBlog can install and upload images, and manage the config.
+With this setup, root will own every file, and only the config and images directories will be writable to other users so that AtomicBlog can install and upload images, and manage the config.
 
 # Installing AtomicBlog
 Assuming you're on the same machine as AtomicBlog has been set up on, open your browser and navigate to `localhost`. You should see the AtomicBlog installer. Fill out the install form as desired, ensuring to use the MySQL user and database you created earlier in this guide. The SQL server will be `localhost`. After this, your blog should be installed and everything should be working smoothly.
