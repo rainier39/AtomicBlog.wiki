@@ -1,5 +1,5 @@
 # Introduction
-AtomicBlog can be installed and run in a variety of environments. These instructions assume a Debian or Ubuntu based Linux distribution. I've used Debian 12 to test and devise the following instructions.
+AtomicBlog can be installed and run in a variety of environments. These instructions assume a Debian or Ubuntu based Linux distribution. I've used Debian 13 to test and devise the following instructions.
 
 **Note that this is assuming you are installing to a local virtual machine or server. Additional changes and steps are required for Internet-facing servers.**
 
@@ -86,7 +86,7 @@ If you need the .htaccess file for some reason, skip this step.
 You may also remove the .git* files, and the README.md file if you wish.
 > sudo rm -rf .git* README.md
 
-Make the core and images directories readable and writable for all users.
+Make the config and images directories readable and writable for all users.
 > sudo chmod 777 config images
 
 OR, for a hardened production setup:
