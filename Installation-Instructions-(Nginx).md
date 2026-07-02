@@ -4,7 +4,7 @@ AtomicBlog can be installed and run in a variety of environments. These instruct
 # Installing Dependencies
 The necessary dependencies can be installed with the following shell command.
 
-> sudo apt install nginx php-fpm php-mysql mariadb-server git
+> sudo apt install nginx php-fpm php-mysql php-gd mariadb-server git
 
 # Setting Up MySQL
 Firstly, enter the MySQL shell with the following command. If you happen to be logged in as root, you may omit the `sudo` in this and all commands in this tutorial.
