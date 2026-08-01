@@ -13,7 +13,6 @@ This wiki will contain the documentation for AtomicBlog. For now, it's relativel
 <img src="https://github.com/user-attachments/assets/c066c20f-ce70-49e0-bf6c-8d7eefe49483" />
 <img src="https://github.com/user-attachments/assets/4ba74b12-0138-4698-a0b8-5a09c462e044" />
 <img src="https://github.com/user-attachments/assets/4a32b9ee-333b-490c-8a70-db2ca43285c4" />
-<img src="https://github.com/user-attachments/assets/e0275615-b10d-402c-b47f-57376702d6d8" />
 <img src="https://github.com/user-attachments/assets/eeb3ee35-f561-4434-949c-c78811e2207a" />
 
 
