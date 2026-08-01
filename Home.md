@@ -1,12 +1,20 @@
 # Welcome to the AtomicBlog wiki!
 This wiki will contain the documentation for AtomicBlog. For now, it's relatively sparse but as more things are "set in stone" it will be updated.
 # Gallery
-<img src="https://github.com/user-attachments/assets/03493bbf-fc2e-463a-b95e-d79d2e6a45ad" />
-<img src="https://github.com/user-attachments/assets/36248eeb-0cac-40a1-a811-8a0dd98e177d" />
-<img src="https://github.com/user-attachments/assets/073947f2-517f-4f2d-8dda-b449f8971236" />
-<img src="https://github.com/user-attachments/assets/0198441f-6a42-4d16-a22d-baa337c5fe86" />
-<img src="https://github.com/user-attachments/assets/adeaed06-f1e5-4731-9012-a9b12cbea03f" />
-<img src="https://github.com/user-attachments/assets/f3e691e9-f052-4935-9278-25b7bd08ec88" />
-<img src="https://github.com/user-attachments/assets/d4ffe4ea-4a8c-410e-a92a-77c25ac81b21" />
-<img src="https://github.com/user-attachments/assets/5437fa2d-5e50-41b2-8884-2dd5c2119afb" />
-<img src="https://github.com/user-attachments/assets/b6bcd870-64e6-4d3c-a485-a3c06220f78b" />
+<img src="https://github.com/user-attachments/assets/5eb9e5c0-a2a0-43fe-8ddf-636b9a65a836" />
+<img src="https://github.com/user-attachments/assets/6cf30440-91ab-4cc6-851f-21418caf3c3e" />
+<img src="https://github.com/user-attachments/assets/1718d4e7-016a-42a0-a097-f3be1f210fa6" />
+<img src="https://github.com/user-attachments/assets/54abddb3-6ebf-4b0a-b923-e73d3f0a3400" />
+<img src="https://github.com/user-attachments/assets/41f6f927-df91-428b-9e40-c1a273679a19" />
+<img src="https://github.com/user-attachments/assets/6953e354-6d5a-4ae5-bbe5-83d58ee34d16" />
+<img src="https://github.com/user-attachments/assets/e3ec5705-45a0-4164-b0b8-b439b5393d8c" />
+<img src="https://github.com/user-attachments/assets/fa4c8876-60fb-4ca5-8c77-714b6edd523a" />
+<img src="https://github.com/user-attachments/assets/ba4c98dc-fde9-43fe-972f-9aa23829d89d" />
+<img src="https://github.com/user-attachments/assets/c066c20f-ce70-49e0-bf6c-8d7eefe49483" />
+<img src="https://github.com/user-attachments/assets/4ba74b12-0138-4698-a0b8-5a09c462e044" />
+<img src="https://github.com/user-attachments/assets/4a32b9ee-333b-490c-8a70-db2ca43285c4" />
+<img src="https://github.com/user-attachments/assets/e0275615-b10d-402c-b47f-57376702d6d8" />
+<img src="https://github.com/user-attachments/assets/eeb3ee35-f561-4434-949c-c78811e2207a" />
+
+
+
