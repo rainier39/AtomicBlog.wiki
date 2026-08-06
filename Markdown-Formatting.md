@@ -1,5 +1,5 @@
 # Introduction
-Blog posts and your blog's footer are formatted using my own implementation of Markdown. This is accomplished with regular expressions, and can be seen in the formatter.php file in the core directory. I have created this documentation page to spare users from having to look at that, however.
+Blog posts and your blog's footer are formatted using my own implementation of Markdown. This is accomplished with regular expressions, and can be seen in the formatter.php file in the core directory. I have created this documentation page to spare users from having to look at that, however. There are also post formatting buttons within the software, though they only contain most, not all of the Markdown that the software supports.
 ## List
 Using asterisks or dashes followed by a space. Like so:
 ```
